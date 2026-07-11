@@ -53,14 +53,13 @@ if you want richer data and are willing to pay for it.
 
 ## Screenshots
 
-*(Add your own screenshots here once you've run it — drop them in
-`assets/screenshots/` and reference them below.)*
+## Screenshots
 
-```
-assets/screenshots/dashboard.png
-assets/screenshots/result-card.png
-assets/screenshots/settings.png
-```
+<p align="center">
+  <img src="assets/screenshots/dashboard.png" alt="Dashboard" width="32%">
+  <img src="assets/screenshots/result-card.png" alt="Result Card" width="32%">
+  <img src="assets/screenshots/settings.png" alt="Settings" width="32%">
+</p>
 
 ## Installation
 
