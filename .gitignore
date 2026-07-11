@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# App-local data (never commit user leads/settings/API keys)
+saved_leads/*.json
+exports/*.csv
+exports/*.xlsx
+exports/*.json
+exports/*.pdf
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/

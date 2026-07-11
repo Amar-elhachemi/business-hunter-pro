@@ -1,0 +1,56 @@
+Business Hunter Pro — Use-Only License
+Copyright (c) 2026 eLhashMIX (elhash.dev)
+
+This is a custom, source-available license. It is NOT an open-source license
+(it does not meet the Open Source Initiative's definition), and it is NOT the
+MIT License. Read it before using this software.
+
+1. GRANT OF USE
+   Permission is granted, free of charge, to any person obtaining a copy of
+   this software and associated documentation files (the "Software"), to use
+   and run the Software — including for personal, educational, and
+   commercial purposes — subject to the restrictions below.
+
+2. RESTRICTIONS
+   Unless you have received prior written permission from the copyright
+   holder, you may NOT:
+     a. Modify, adapt, translate, or create derivative works based on the
+        Software or any part of it;
+     b. Redistribute, sublicense, sell, rent, lease, or otherwise make the
+        Software (in original or modified form) available to any third
+        party, whether for a fee or free of charge;
+     c. Remove or alter any copyright, attribution, or license notice
+        contained in the Software;
+     d. Represent a modified or redistributed copy as the original project.
+
+3. PERMITTED
+   You MAY:
+     a. Download, install, and run the Software for your own use;
+     b. Fork or clone the repository for the sole purpose of reading the
+        source code and submitting improvements back to the original
+        project (e.g. via a pull request), provided you do not distribute
+        your fork or any modified copy to anyone else;
+     c. Report issues, request features, or contribute changes back to the
+        original repository under terms agreed with the copyright holder.
+
+4. NO WARRANTY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL
+   THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING
+   FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.
+
+5. TERMINATION
+   Any use in violation of Section 2 automatically terminates the
+   permissions granted in Section 1, with no need for further notice from
+   the copyright holder.
+
+6. CONTACT
+   For permission to modify, redistribute, or build on this Software beyond
+   what's permitted above, contact the copyright holder via elhash.dev.
+
+---
+This license was custom-drafted for this project and has not been reviewed
+by a lawyer. If enforceability matters to you commercially (e.g. you plan to
+act against violators), have it reviewed by an actual attorney in your
+jurisdiction before relying on it.
